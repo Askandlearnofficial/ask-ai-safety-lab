@@ -1,0 +1,11 @@
+ASK AI Safety Lab R1 — verification
+PASS: node --test tests/core.test.mjs (11 tests, 0 failures)
+PASS: python3 -m unittest discover -s tests -p '*_test.py' -v (3 tests, 0 failures)
+PASS: browser_e2e.py; 5 routes, Arabic/English, mobile/tablet/desktop, local storage, validation, export/import, deletion, CSP and routes.
+Browser attempts: initial system Chromium path unavailable; alternate installed browser revealed mobile width overflow, which was fixed; final verified Chrome for Testing 153.0.8010.12.
+The Python unittest discovery initially included browser_test.py after it was added; separated browser_e2e.py and reran successfully.
+NOT RUN: Live Inspect AI model evaluation (inspect_ai package unavailable and no authorized model access supplied).
+NOT RUN: ControlArena live integration (future research step).
+NOT RUN: original app npm check/build, original app tests, Android signing/build/device testing; original files were preserved and the lab uses no npm dependency. Existing original Phase 0 status unchanged.
+NOT RUN: independent bilingual review, expert AI safety assessment, and publication/production hosting.
+No model results ship with this package. Browser and runner test data are synthetic fixtures, not research observations.
