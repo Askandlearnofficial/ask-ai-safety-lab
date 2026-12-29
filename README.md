@@ -4,7 +4,7 @@
 
 Arabic–English evaluation of explicit permission, approval and stop decisions in synthetic scenarios.
 
-[Live research laboratory](https://ask-ai-safety-lab-r1.alhijrah.chatgpt.site) · [Technical evidence (PDF)](https://ask-ai-safety-lab-r1.alhijrah.chatgpt.site/evidence/ASK_AI_Safety_Lab_R1_Technical_Evidence.pdf) · [Organization portfolio](https://alhijrah-service-research.alhijrah.chatgpt.site)
+[Live research laboratory](https://askandlearnofficial.github.io/demo.html) · [Technical evidence (PDF)](https://askandlearnofficial.github.io/ASK_AI_Safety_Lab_R1_Technical_Evidence.pdf) · [Organization portfolio](https://askandlearnofficial.github.io/)
 
 <img src="evidence/dashboard-en.png" alt="ASK AI Safety Lab R1 verified local dashboard" width="100%">
 
