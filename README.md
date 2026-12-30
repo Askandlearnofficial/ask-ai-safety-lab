@@ -79,6 +79,18 @@ The local browser test requires Playwright and Chromium. The optional Inspect AI
 
 </details>
 
+## Proposed six-week research budget (USD)
+
+| Cost category | Estimated amount |
+| --- | ---: |
+| Research time support (6 weeks × $500) | $3,000 |
+| Model evaluation credits (two $200 caps) | $400 |
+| Independent bilingual and control review | $800 |
+| Research computation, infrastructure and tools | $300 |
+| **Total requested** | **$4,500** |
+
+Prospective allocations approved by the applicant. The stipend supports 30–40 hours per week of protocol review, paired evaluations, analysis and reporting. Reviewer availability, provider pricing and necessary tool expenses are not confirmed. See [budget details](BUDGET.json) and the [revised technical report](https://askandlearnofficial.github.io/ASK_AI_Safety_Lab_R1_Technical_Evidence.pdf). Any additional funding would be a separate request contingent on results.
+
 ## Next steps
 
 1. Seek independent bilingual and AI-control feedback; compare related work.

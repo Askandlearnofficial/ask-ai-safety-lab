@@ -1,0 +1,32 @@
+{
+  "currency": "USD",
+  "revision": "2026-12-30",
+  "status": "prospective_estimate_applicant_approved",
+  "weeks": 6,
+  "hours_per_week_min": 30,
+  "hours_per_week_max": 40,
+  "requested_total": 4500,
+  "items": [
+    {
+      "category": "Research time support",
+      "amount_usd": 3000,
+      "basis": "6 weeks x $500; 30–40 hours per week for protocol review, paired runs, analysis and reporting"
+    },
+    {
+      "category": "Model evaluation credits",
+      "amount_usd": 400,
+      "basis": "Two $200 spending caps; provider access and pricing to be confirmed"
+    },
+    {
+      "category": "Independent bilingual and control review",
+      "amount_usd": 800,
+      "basis": "Estimated independent review of translation equivalence, methodology and error coding; reviewer availability and quote not confirmed"
+    },
+    {
+      "category": "Research computation, infrastructure and tools",
+      "amount_usd": 300,
+      "basis": "Estimated project-specific compute, hosting or tool costs; document actual expenses; free local tooling first"
+    }
+  ],
+  "notes": "Prospective allocations, not incurred expenses or vendor quotes. Further funding would be a separate request contingent on results."
+}
